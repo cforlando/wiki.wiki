@@ -1,9 +1,9 @@
 Welcome to the wiki!
 
 Index
-1. New? Start Here! 
-     1. Add name / skills to database
-     1. Join Slack
+1. New? Start Here! (Welcome Slide Deck)
+     1. Add Name and Skills to Database
+     1. Join our Slack
      1. Introduce yourself
      1. Make buddies
 1. How to Join a Project
