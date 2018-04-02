@@ -1,4 +1,4 @@
-1. New? Start Here! (Welcome Slide Deck)
+1. New? Start Here!
      1. Add Name and Skills to Database
      1. Join our Slack
      1. Introduce yourself
