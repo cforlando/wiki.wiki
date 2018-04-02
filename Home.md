@@ -1,4 +1,5 @@
-Welcome to the wiki!
+#Welcome to the wiki!
 
-Index
-IS THIS YOUR FIRST TIME? Find out what you can do and who we are here! ---------------------------------------------------->
+#Overview of what this is
+
+Text about what you can find out and how to use the bar to he left.
