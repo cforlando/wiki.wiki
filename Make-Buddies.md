@@ -10,7 +10,7 @@ Get the encouragement and support you need to make the most of your experience.
 
 Here are a few ways to find a buddy:
 
-1. Attend one of our [meetups](https://www.meetup.com/Code-For-Orlando/events/). [Note: will there be a sign up system upon arrival to match buddies?] 
+1. Attend one of our [meetups](https://www.meetup.com/Code-For-Orlando/events/).
 1. Join our [Slack](https://github.com/cforlando/wiki/wiki/Join-Slack) and connect with brigade members in the #general chat channel. Let people know you're looking for a buddy.
 
 When you find out who your buddy is, make introductions and exchange contact information. Regularly check in with your buddy to stay productive, get feedback or discuss your progress on a project.
