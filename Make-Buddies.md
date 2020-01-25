@@ -8,9 +8,8 @@ Get the encouragement and support you need to make the most of your experience.
 
 ## How to Make a Buddy
 
-Here are a few ways to find a buddy:
+Join our [Slack](https://github.com/cforlando/wiki/wiki/Join-Slack) and connect with brigade members in the #brigade-buddies channel. Every two weeks on Monday, the Donut app will send you a direct message introducing you to a brigade member within the channel and notify you to arrange a chat or work session. You can meet in person or remotely. If you'd like to opt out or snooze intros, you can leave #brigade-buddies at any time. Rejoin the channel when you're ready to participate in program. 
 
-1. Attend one of our [meetups](https://www.meetup.com/Code-For-Orlando/events/).
-1. Join our [Slack](https://github.com/cforlando/wiki/wiki/Join-Slack) and connect with brigade members in the #general chat channel. Let people know you're looking for a buddy.
+If that's not your thing, connect with a brigade member in person. Attend one of our [meetups](https://www.meetup.com/Code-For-Orlando/events/). Let people know you're looking for a buddy.
 
 When you find out who your buddy is, make introductions and exchange contact information. Regularly check in with your buddy to stay productive, get feedback or discuss your progress on a project.
