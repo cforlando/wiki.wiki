@@ -10,7 +10,7 @@ Get the encouragement and support you need to make the most of your experience.
 
 Join our [Slack](https://github.com/cforlando/wiki/wiki/Join-Slack) and connect with brigade members in the #brigade-buddies channel. 
 
-Donut, a Slack app, will send you a direct message introducing you to a brigade member within the channel every two weeks and encourage you to arrange a chat or work session. You can meet in person or remotely. If you'd like to opt out or snooze intros, you can leave #brigade-buddies at any time. Rejoin the channel when you're ready to participate in program. 
+Donut, a Slack app, will send you a direct message introducing you to a brigade member within the channel every two weeks and encourage you to arrange a chat or work session. You can meet in person or remotely. If you'd like to opt out or snooze intros, you can leave #brigade-buddies at any time. Rejoin the channel when you're ready to participate in the program. 
 
 Not your thing? No problem, connect with a brigade member in person. Attend one of our [meetups](https://www.meetup.com/Code-For-Orlando/events/). Let people know you're looking for a buddy.
 
