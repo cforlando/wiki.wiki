@@ -1,0 +1,61 @@
+# Resources
+
+Here you will find some of our brigade members' favorite free and low-cost resources that help them build awesome tools and experiences for the community.
+
+## Code for America
+
+[Coding a Better Government](https://www.ted.com/talks/jennifer_pahlka_coding_a_better_government) - TED Talk by Code for America founder Jen Pahlka
+
+## User Research and Testing
+
+[Qualitative Research Practice Guide](https://info.codeforamerica.org/qualitative-research)
+
+## Design and Development
+
+### Courses
+
+[Orange County Public Library System/Melrose Center](https://www.ocls.info/learning-research)
+
+[W3Schools](https://www.w3schools.com/)
+
+[CodeAcademy](https://www.codecademy.com)
+
+[EdX](https://www.edx.org/)
+
+[Khan Academy](https://www.khanacademy.org/)
+
+
+### Books
+
+[Programming Books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#professional-development)
+
+## Project Management Tools
+
+[Slack](https://github.com/cforlando/wiki/wiki/Join-Slack)
+
+[Github](https://github.com/cforlando) 
+
+[Trello](https://trello.com/)
+
+[Google Docs](https://www.google.com/docs/about/)
+
+## Data
+
+### City Data
+
+[Orlando's Open Data Portal](https://data.cityoforlando.net/)
+
+[Orlando GIS Data](http://www.cityoforlando.net/gis/gis-data-download/)
+
+### County Data
+
+[Orange County GIS Data](https://www.orangecountyfl.net/PlanningDevelopment/InteractiveMapping.aspx#.XugmPC2ZNZ0)
+
+### State Data
+
+[Tabs on Tally API - Florida Legislative Data](https://tabsontallahassee.com/api/)
+
+[Florida Geographic Data Library](http://www.fgdl.org/metadataexplorer/explorer.jsp)
+
+### National Data
+[Data.gov Data Sets](https://www.data.gov/)
