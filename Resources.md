@@ -6,6 +6,8 @@ Here you will find some of our brigade members' favorite free and low-cost resou
 
 [Coding a Better Government](https://www.ted.com/talks/jennifer_pahlka_coding_a_better_government) - TED Talk by Code for America founder Jen Pahlka
 
+[Brigade Organization Resources and Tools](https://brigade.codeforamerica.org/resources)
+
 ## User Research and Testing
 
 [Qualitative Research Practice Guide](https://info.codeforamerica.org/qualitative-research)
