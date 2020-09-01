@@ -6,7 +6,18 @@ Here you will find some of our brigade members' favorite free and low-cost resou
 
 [Coding a Better Government](https://www.ted.com/talks/jennifer_pahlka_coding_a_better_government) - TED Talk by Code for America founder Jen Pahlka
 
+[Code for America Brigade Network Website](https://brigade.codeforamerica.org)
+
 [Brigade Organization Resources and Tools](https://brigade.codeforamerica.org/resources)
+
+[Code for America Newsletter](https://info.codeforamerica.org/newsletter)
+
+[Code for America Slack](https://c4a.me/slack)
+
+[Code for America Discourse](http://discourse.codeforamerica.org) - knowledge base and discussion forum 
+
+[National Advisory Council](https://brigade.codeforamerica.org/about/national-advisory-council) - Code for Orlando is part of the South region.
+
 
 ## Brigade Network
 
