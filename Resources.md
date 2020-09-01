@@ -6,10 +6,6 @@ Here you will find some of our brigade members' favorite free and low-cost resou
 
 [Coding a Better Government](https://www.ted.com/talks/jennifer_pahlka_coding_a_better_government) - TED Talk by Code for America founder Jen Pahlka
 
-[Code for America Brigade Network Website](https://brigade.codeforamerica.org)
-
-[Brigade Organization Resources and Tools](https://brigade.codeforamerica.org/resources)
-
 [Code for America Newsletter](https://info.codeforamerica.org/newsletter)
 
 [Code for America Slack](https://c4a.me/slack)
@@ -20,6 +16,10 @@ Here you will find some of our brigade members' favorite free and low-cost resou
 
 
 ## Brigade Network
+
+[Code for America Brigade Network Website](https://brigade.codeforamerica.org)
+
+[Brigade Organization Resources and Tools](https://brigade.codeforamerica.org/resources)
 
 [How do I build...?](https://github.com/code-for-nashville/handbook/blob/master/projects/how-do-i-build.md) - Code for Nashville's resources for building and deploying common types of websites and applications
 
