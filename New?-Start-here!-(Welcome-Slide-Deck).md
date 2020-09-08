@@ -1,1 +1,1 @@
-Slide deck!
+Interested in getting involved as a volunteer? Review our Quick Start Guide: https://bit.ly/cfo-quick-guide
