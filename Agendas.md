@@ -1,5 +1,7 @@
 ## 2020
 
+[November 2020 Community Action Night](https://github.com/cforlando/wiki/blob/master/meeting-notes/11-05-2020.md)
+
 [October 2020 Community Action Night](https://github.com/cforlando/wiki/blob/master/meeting-notes/10-06-2020.md)
 
 [National Day of Civic Hacking 2020](https://github.com/cforlando/wiki/blob/master/meeting-notes/09-12-2020.md)
