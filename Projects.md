@@ -3,7 +3,7 @@
 | Active? | Project Name | Topic | Contact | Slack Channel | README | Wiki | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | :heavy_check_mark: | [Code for Orlando Wiki](https://github.com/cforlando/wiki) | Leadership & Management | Krystina, @Krystina | #governance | [🔗](https://github.com/cforlando/wiki/blob/master/README.md) | [🔗](https://github.com/cforlando/wiki/wiki) | |
-| :heavy_check_mark: | Brigade Collaboration | Leadership & Management | Krystina, @Krystina | #southeast-brigades on [Code for America Slack](https://slack.codeforamerica.org) | Needs README | Needs Wiki | |
+| :heavy_check_mark: | Brigade Collaboration | Leadership & Management | Krystina, @Krystina | #brigade-collab on [Code for America Slack](https://slack.codeforamerica.org) | Needs README | Needs Wiki | |
 |  | [Stay Safe Orlando](http://staysafeorlando.com) | Public Safety | Florence, @Florence | #staysafeorlando | Needs README | Needs Wiki | On Hold |
 |  | [Code for Orlando Website](https://github.com/cforlando/code-for-orlando.github.io) | Technology | Axel, @axel | #cforlando-website | [🔗](https://github.com/cforlando/code-for-orlando.github.io/blob/master/README.md) | [🔗](https://github.com/cforlando/code-for-orlando.github.io/wiki) | On Hold |
 |  | Florida Reemployment Assistance Program Design Audit | Social Justice/Impact | Krystina, @Krystina | #national-day-of-civic-hacking | Needs README | Needs Wiki | Maintaining |
