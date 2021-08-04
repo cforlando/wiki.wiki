@@ -1,3 +1,7 @@
+## 2021
+
+[August 2021 Community Action Night](https://github.com/cforlando/wiki/blob/master/meeting-notes/08-03-2021.md)
+
 ## 2020
 
 [November 2020 Community Action Night](https://github.com/cforlando/wiki/blob/master/meeting-notes/11-05-2020.md)
