@@ -2,6 +2,8 @@
 
 [August 2021 Community Action Night](https://github.com/cforlando/wiki/blob/master/meeting-notes/08-03-2021.md)
 
+[Orlando & Tampa National Day of Civic Hacking 2021](https://github.com/cforlando/wiki/blob/master/meeting-notes/09-18-2021.md)
+
 ## 2020
 
 [November 2020 Community Action Night](https://github.com/cforlando/wiki/blob/master/meeting-notes/11-05-2020.md)
