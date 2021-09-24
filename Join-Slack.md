@@ -19,3 +19,7 @@ We host several channels, which are subgroups where we share messages, tools and
 ## Further Reading
 
 [How to Use Slack](https://slack.com/resources/using-slack/your-quick-start-guide-to-slack)
+
+## Questions?
+
+#ask-cfo
