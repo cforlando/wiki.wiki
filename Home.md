@@ -49,3 +49,5 @@ Travel Guide (Coming Soon)
 ## Stepping down
 
 ## Resources
+
+[Glossary of Key Terms](https://github.com/cforlando/wiki/wiki/Glossary-of-Key-Terms)
