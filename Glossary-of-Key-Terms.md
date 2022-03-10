@@ -2,8 +2,8 @@ This glossary provides an overview language commonly used in Code for Orlando, b
 
 **Contents**
 
-* [Key Terms Around Code for Orlando People](https://github.com/cforlando/wiki/wiki/_new#key-terms-around-code-for-orlando-people)
-* [Key Terms Around Partners](https://github.com/cforlando/wiki/wiki/_new#key-terms-around-partners)
+* [Key Terms Around Code for Orlando People](https://github.com/cforlando/wiki/wiki/Glossary-of-Key-Terms#key-terms-around-code-for-orlando-people)
+* [Key Terms Around Partners](https://github.com/cforlando/wiki/wiki/Glossary-of-Key-Terms#key-terms-around-code-for-orlando-people)
 
 ## Key Terms Around Code for Orlando People
 
