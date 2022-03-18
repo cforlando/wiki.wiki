@@ -20,6 +20,8 @@ We host several channels, which are subgroups where we share messages, tools and
 
 [How to Use Slack](https://slack.com/resources/using-slack/your-quick-start-guide-to-slack)
 
+[Slack Best Practices for Volunteers](https://discourse.codeforamerica.org/t/slack-best-practices-for-volunteers/1257)
+
 ## Questions?
 
 #ask-cfo
